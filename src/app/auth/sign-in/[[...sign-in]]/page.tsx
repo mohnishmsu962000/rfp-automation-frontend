@@ -58,7 +58,7 @@ export default function SignInPage() {
       <div className="relative z-10 w-full max-w-md px-4">
         <div className="mb-8 text-center">
           <h1 className="text-6xl font-light mb-2 bg-gradient-to-r from-brand-primary via-purple-500 to-pink-500 bg-clip-text text-transparent">
-            RFPGen
+            ScaleRFP
           </h1>
           <p className="text-gray-500 text-sm font-light">Automate your RFP responses with AI</p>
         </div>
